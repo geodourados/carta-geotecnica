@@ -47,7 +47,15 @@ C:\OSGeo4W\bin\python-qgis-ltr.bat criar_projeto_qgis.py previa.png
 
 O script sobrescreve o `.qgz`; ajustes feitos à mão no QGIS são perdidos.
 
-## Pendências
+## Layouts de impressão
 
-- Perfis topográficos A e B (no original vêm de um DXF) não estão no layout.
-- Logotipos, diagrama de orientação e equipe técnica completa não estão no layout.
+- `Carta Geotécnica 1:15.000`: layout com a base cartográfica atual e cores da versão escaneada.
+- `Carta original (PDF 2005)`: reproduz o arranjo de `docs/Carta_Geotécnica.pdf`. Legenda, orientação, sistema de coordenadas, equipe, GEOSUL e perfis são imagens recortadas do PDF (`docs/layout_pdf/`); mapa, malha e título são do QGIS.
+
+![Layout do PDF](previa_layout_pdf.png)
+
+Para recriar o segundo layout sem refazer o projeto (depois de `criar_projeto_qgis.py`, rode também):
+
+```powershell
+C:\OSGeo4W\bin\python-qgis-ltr.bat layout_pdf.py previa_layout_pdf.png
+```
