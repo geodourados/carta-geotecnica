@@ -1,0 +1,8 @@
+*.rar
+*.lock
+*.qgz~
+*.qgs~
+*.aux.xml
+*-attachments.zip
+__pycache__/
+.env*
